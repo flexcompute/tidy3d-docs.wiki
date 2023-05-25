@@ -23,3 +23,6 @@ click "save"
 6. The version should now be on the "active versions" list just above. And if you click on it, it will open to the build.
 <img width="1155" alt="image" src="https://github.com/flexcompute-readthedocs/tidy3d-docs/assets/92756888/b278dd21-8594-4c7b-8f15-8efb264d3efa">
 
+7. Look over the build and verify that some of the pages look correct, especially the "examples"
+
+8. After this branch is merged into develop, either delete the branch or remove it from 'active' versions on readthedocs.
