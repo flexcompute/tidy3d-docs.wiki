@@ -20,9 +20,14 @@ click "activate"
 
 click "save"
 
-6. The version should now be on the "active versions" list just above. And if you click on it, it will open to the build.
+6. The version should now be on the "active versions" list just above.
 <img width="1155" alt="image" src="https://github.com/flexcompute-readthedocs/tidy3d-docs/assets/92756888/b278dd21-8594-4c7b-8f15-8efb264d3efa">
 
-7. Look over the build and verify that some of the pages look correct, especially the "examples"
+7. Navigate to "builds", select this new version and build it. 
+<img width="552" alt="image" src="https://github.com/flexcompute-readthedocs/tidy3d-docs/assets/92756888/f19f1a66-7c5a-4e3f-be71-8ac07a1d6c18">
 
-8. After this branch is merged into develop, either delete the branch or remove it from 'active' versions on readthedocs.
+8. After about 15 minutes, the build should complete and you can view it through "view docs" link. If it errors, we need to look into the issue.
+
+9. Look over the build and verify that some of the pages look correct, especially the "examples"
+
+10. After this branch is merged into develop, either delete the branch or remove it from 'active' versions on readthedocs (to avoid too many active branches being present over time)
